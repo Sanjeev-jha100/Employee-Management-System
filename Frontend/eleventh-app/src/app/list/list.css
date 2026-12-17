@@ -1,0 +1,21 @@
+a{
+    text-decoration: none;
+   
+}
+button{
+     margin: 5px;
+     
+}
+table, td, th {
+  border: 1px solid;
+}
+
+table {
+  border-collapse: collapse;
+}
+th{
+    background-color: rgb(84, 123, 123);
+}
+td{
+    background-color: blanchedalmond;
+}

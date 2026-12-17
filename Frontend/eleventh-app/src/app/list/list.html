@@ -1,0 +1,25 @@
+<h1>User data</h1>
+<table  style="width :100%"  cellpadding="5" >
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    @for(user of Employees();track user.id){
+        <tr>
+            <td>{{user.id}}</td>
+            <td>{{user.name}}</td>
+            <td>{{user.age}}</td>
+            <td>{{user.email}}</td>
+            <td>
+                <button><a [routerLink]="[`/edit`,user.id]">Edit</a></button>
+                
+                <button (click)="delemployee(user.id)">Delete</button>
+            </td>
+        </tr>
+    }
+</table>

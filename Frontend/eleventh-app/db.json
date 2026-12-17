@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "name": "sanjeev",
+      "age": 281,
+      "email": "ajha12188@gmail.com",
+      "id": "1"
+    },
+    {
+      "name": "vijay",
+      "age": 232,
+      "email": "vijay@gmail.com",
+      "id": "OWPWd6-QSMk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

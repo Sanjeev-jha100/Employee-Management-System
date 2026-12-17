@@ -1,0 +1,10 @@
+<div><p>Add data</p>
+
+<form [formGroup]="userform" (ngSubmit)="adddata()">
+    <input type="text" formControlName="name" placeholder="name" autofocus/><br><br>
+    <input type="number" formControlName="age" placeholder="age"><br><br>
+    <input type="text" formControlName="email" placeholder="email"><br><br>
+    <button type="submit" [disabled]="userform.invalid">Add</button>
+</form>
+</div>
+

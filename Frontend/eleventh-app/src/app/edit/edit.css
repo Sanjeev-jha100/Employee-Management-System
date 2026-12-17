@@ -1,0 +1,23 @@
+div{
+    text-align: center;
+    background:linear-gradient(to left, rgb(6, 34, 15),rgb(231, 64, 64)) ;
+    padding: 20px;
+    width: 30%;
+    margin-left: 35%;
+    margin-top: 50px;
+    border-radius: 10px;
+
+}
+input{
+    padding: 6px;
+    border-radius: 20px;
+    color: red;
+    
+}
+button{
+    color:green;
+    background-color: cyan;
+    border-radius: 5px;
+    padding: 5px;
+    
+}

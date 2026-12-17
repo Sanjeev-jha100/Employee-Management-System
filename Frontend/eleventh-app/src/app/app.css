@@ -1,0 +1,11 @@
+h2{
+    text-align: center;
+    background: linear-gradient(to right,#12134e,rgb(238, 238, 41));
+    padding: 15px;
+}
+a{
+    text-decoration: none;
+}
+button{
+    margin-right: 5px;
+}
