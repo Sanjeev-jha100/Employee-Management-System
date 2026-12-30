@@ -44,11 +44,15 @@ export class Edit {
     if(this.userform.valid){
       const updates:user={
         name:this.userform.value.name!,
-          age:Number(this.userform.value.age),
-          email:this.userform.value.email!
+        age:Number(this.userform.value.age),
+        email:this.userform.value.email!
       }
       this.userservice.updateEmp(this.userId,updates).subscribe(()=>{this.router.navigate(['/'])})
     }
+  }
+
+  cancel(){
+    this.router.navigate(['/']);
   }
 
 

@@ -8,5 +8,6 @@ class Users(models.Model):
     age = models.IntegerField()
     email = models.EmailField()
 
+    
     def __str__(self):
         return self.name

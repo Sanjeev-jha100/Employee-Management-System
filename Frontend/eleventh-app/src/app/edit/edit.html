@@ -5,7 +5,8 @@
     <input type="text" formControlName="name" placeholder="name"><br><br>
     <input type="number" formControlName="age" placeholder="age"><br><br>
     <input type="text" formControlName="email" placeholder="email"><br><br>
-   <button type="submit" [disabled]="userform.invalid">update user</button>
+   <button type="submit" [disabled]="userform.invalid">update user</button>&nbsp;
+   <button (click)="cancel()">cancel</button>
 
 </form>
 </div>

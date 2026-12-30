@@ -24,7 +24,7 @@ Employees=signal<any[]>([])
   }
 
   delemployee(id:string){
-    if(confirm("Delete this user")){
+    if(confirm("Can You Delete this User..")){
       this.userservice.delEmp(id).subscribe(()=>this.loaddata())
     }}
 

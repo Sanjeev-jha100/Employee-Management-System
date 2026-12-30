@@ -4,6 +4,7 @@ a{
 }
 button{
      margin: 5px;
+     cursor: pointer;
      
 }
 table, td, th {
@@ -18,4 +19,9 @@ th{
 }
 td{
     background-color: blanchedalmond;
+}
+button:hover {
+  color: red;
+  transform: scale(0.98);
+  
 }
